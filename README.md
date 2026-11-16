@@ -5,9 +5,9 @@ i'm a second-year statistics & computer science student at the university of ill
 outside of tech, i love creating and editing content for my own and others' social media platforms. funny enough, my interest in content performance, audience engagement, and analytics is actually what got me into statistics and computer science in the first place!
 
 feel free to reach out to me!
-- 💬 **Discord** - [@trayhouse](https://discordapp.com/users/468257083720990731)
-- 🔗 **LinkedIn** - [linkedin.com/in/srihas115](https://www.linkedin.com/in/srihas115/)
-- 📧 **Email** - srihasgupta@gmail.com
+- 💬 **discord** - [@trayhouse](https://discordapp.com/users/468257083720990731)
+- 🤝 **linkedin** - [linkedin.com/in/srihas115](https://www.linkedin.com/in/srihas115/)
+- 📧 **email** - srihasgupta@gmail.com
 
 <!--
 **srihas115/srihas115** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
