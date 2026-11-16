@@ -1,8 +1,8 @@
 ## hey welcome to my github profile 🔥
 
-I'm a second-year **Statistics & Computer Science** student at the **University of Illinois Urbana-Champaign**, passionate about AI engineering, performance optimization, and building impactful technology. I'm especially interested in improving efficiency at both the systems and product levels, combining technical problem-solving with a product-oriented mindset.
+i'm a second-year statistics & computer science student at the university of illinois urbana-champaign! i'm really into ai engineering, performance optimization, and building cool things that make an impact. i especially enjoy figuring out how to make things faster, smarter, and more efficient, whether that's at the systems level or from a product perspective.
 
-Outside of tech, I enjoy creating and editing content for my own and others' social media platforms. My love for content performance, audience engagement, and analytics is actually what first sparked my interest in statistics and computer science!
+outside of tech, i love creating and editing content for my own and others' social media platforms. funny enough, my interest in content performance, audience engagement, and analytics is actually what got me into statistics and computer science in the first place!
 
 feel free to reach out to me!
 - 💬 **Discord** - [@trayhouse](https://discordapp.com/users/468257083720990731)
