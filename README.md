@@ -1,13 +1,13 @@
-## hey welcome to my github profile 🔥
+## hey welcome to my github 🔥
 
-i'm a second-year statistics & computer science student at the university of illinois urbana-champaign! i'm really into ai engineering, performance optimization, and building cool things that make an impact. i especially enjoy figuring out how to make things faster, smarter, and more efficient, whether that's at the systems level or from a product perspective.
+i'm a sophomore at the university of illinois majoring in statistics and computer science! i'm really into, data science, agentic ai and workflow optimization. i especially enjoy figuring out how to make things faster, smarter, and more efficient, whether that's at the systems level or from a product perspective.
 
-outside of tech, i love creating and editing content for my own and others' social media platforms. funny enough, my interest in content performance, audience engagement, and analytics is actually what got me into statistics and computer science in the first place!
+outside of tech, i love creating and editing content, whether that be managing youtube channels or editing videos! funnily enough, my interest in content performance and analytics is actually what got me into applied statistics in computer science + programming in the first place!
 
 feel free to reach out to me!
-- 💬 **discord** - [@trayhouse](https://discordapp.com/users/468257083720990731)
-- 🤝 **linkedin** - [linkedin.com/in/srihas115](https://www.linkedin.com/in/srihas115/)
-- 📧 **email** - srihasgupta@gmail.com
+- 💬 discord - [@trayhouse](https://discordapp.com/users/468257083720990731)
+- 🤝 linkedin - [linkedin.com/in/srihas115](https://www.linkedin.com/in/srihas115/)
+- 📧 email - srihasgupta@gmail.com
 
 <!--
 **srihas115/srihas115** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
