@@ -1,6 +1,6 @@
 ## hey welcome to my github 🔥
 
-i'm a sophomore at the university of illinois majoring in statistics and computer science! i'm really into, data science, agentic ai and workflow optimization. i especially enjoy figuring out how to make things faster, smarter, and more efficient, whether that's at the systems level or from a product perspective.
+i'm a sophomore at uiuc majoring in statistics & computer science! i'm really into, data science, agentic ai and workflow optimization. i especially enjoy figuring out how to make things faster, smarter, and more efficient, whether that's at the systems level or from a product perspective.
 
 outside of tech, i love creating and editing content, whether that be managing youtube channels or editing videos! funnily enough, my interest in content performance and analytics is actually what got me into applied statistics in computer science + programming in the first place!
 
