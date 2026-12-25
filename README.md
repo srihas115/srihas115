@@ -21,7 +21,6 @@
 - editing portfolio - [trayhouse.carrd.co](https://trayhouse.carrd.co)
 - discord - [@trayhouse](https://discordapp.com/users/468257083720990731)
 - linkedin - [linkedin.com/in/srihas115](https://www.linkedin.com/in/srihas115/)
-- email - [srihasgupta@gmail.com](mailto:srihasgupta@gmail.com)
 
 <!--
 **srihas115/srihas115** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
