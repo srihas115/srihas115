@@ -10,6 +10,7 @@
 - i'm a sophomore at uiuc majoring in statistics & computer science
 - interested in data science, agentic ai, and workflow optimization
 - i enjoy figuring out how to make things faster, smarter, and more efficient, whether that's at the systems level or from a product perspective
+- previously at uic, i led the [acm ai fluency sig](https://acm-uic.github.io/) and was on the [2027 sparkhacks media board](https://sparkives.sparkhacks.org/)
 
 ## outside of tech
 
