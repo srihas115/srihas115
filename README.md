@@ -8,12 +8,12 @@
 ## about
 
 - i'm a sophomore at uiuc majoring in statistics & computer science
-- really into data science, agentic ai, and workflow optimization
+- interested in data science, agentic ai, and workflow optimization
 - i enjoy figuring out how to make things faster, smarter, and more efficient, whether that's at the systems level or from a product perspective
 
 ## outside of tech
 
-- i love creating and editing content, from managing youtube channels to editing videos
+- i create and edit content, from managing youtube channels to editing videos
 - funnily enough, content performance and analytics are what got me into applied statistics, computer science, and programming in the first place!
 
 ## feel free to reach out!
