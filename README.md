@@ -3,7 +3,6 @@
   i'm srihas
 </h1>
 
----
 
 ## about
 
