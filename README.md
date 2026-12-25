@@ -1,13 +1,28 @@
-## hey welcome to my github 🔥
+<h1 align="center">
+  hey, welcome to my github 🔥<br>
+  i'm srihas
+</h1>
 
-i'm a sophomore at uiuc majoring in statistics & computer science! i'm really into, data science, agentic ai and workflow optimization. i especially enjoy figuring out how to make things faster, smarter, and more efficient, whether that's at the systems level or from a product perspective.
+---
 
-outside of tech, i love creating and editing content, whether that be managing youtube channels or editing videos! funnily enough, my interest in content performance and analytics is actually what got me into applied statistics in computer science + programming in the first place!
+## about
 
-feel free to reach out to me!
-- 💬 discord - [@trayhouse](https://discordapp.com/users/468257083720990731)
-- 🤝 linkedin - [linkedin.com/in/srihas115](https://www.linkedin.com/in/srihas115/)
-- 📧 email - srihasgupta@gmail.com
+- i'm a sophomore at uiuc majoring in statistics & computer science
+- really into data science, agentic ai, and workflow optimization
+- i enjoy figuring out how to make things faster, smarter, and more efficient, whether that's at the systems level or from a product perspective
+
+## outside of tech
+
+- i love creating and editing content, from managing youtube channels to editing videos
+- funnily enough, content performance and analytics are what got me into applied statistics, computer science, and programming in the first place!
+
+## feel free to reach out!
+
+- youtube - [@tray_house](https://www.youtube.com/@tray_house)
+- editing portfolio - [trayhouse.carrd.co](https://trayhouse.carrd.co)
+- discord - [@trayhouse](https://discordapp.com/users/468257083720990731)
+- linkedin - [linkedin.com/in/srihas115](https://www.linkedin.com/in/srihas115/)
+- email - [srihasgupta@gmail.com](mailto:srihasgupta@gmail.com)
 
 <!--
 **srihas115/srihas115** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
