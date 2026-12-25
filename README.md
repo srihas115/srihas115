@@ -18,7 +18,6 @@
 
 ## feel free to reach out!
 
-- youtube - [@tray_house](https://www.youtube.com/@tray_house)
 - editing portfolio - [trayhouse.carrd.co](https://trayhouse.carrd.co)
 - discord - [@trayhouse](https://discordapp.com/users/468257083720990731)
 - linkedin - [linkedin.com/in/srihas115](https://www.linkedin.com/in/srihas115/)
